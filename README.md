@@ -13,7 +13,9 @@ Le notebook reprend l'intégralité de la fiche TP (« Séance 6 Ens Sc IA ») e
   - **b) non supervisé** — Exemple 4 : Twitch (cartographie des chaînes, suggestions de streamers).
   - **c) par renforcement** — Exemple 5 : IA au jeu du bâton (type Fort Boyard ; entraînement commenté, table `V(s)` apprise, évaluation, puis jeu contre l'IA).
 - **d) Bilan** : Quizz 1, 2, 3 (avec les schémas d'aide).
-- **3°) Des limites ?** — Exemple 6 : robot Microsoft « Tay » (biais) ; Exemple 7 : algorithmes de suggestion YouTube (biais de confirmation, effet bulle, schéma à compléter) ; Exemple 8 : lois de la robotique d'Asimov.
+- **3°) Des limites ?** — Exemple 6 : robot Microsoft « Tay » (données d'entraînement polluées) ; Exemple 7 : algorithmes de suggestion YouTube (biais de confirmation, effet bulle, schéma à tracer en Python) ; Exemple 8 : lois de la robotique d'Asimov.
+- **4°) Chasse au bogue** — faire deviner des chiffres manuscrits à une IA **scikit-learn** (k plus proches voisins) : trois bogues à expliquer et corriger (savoir-faire exigible). Nécessite scikit-learn (disponible sur Basthon).
+- **Bonus (pour les plus rapides)** — test de diagnostic : tableau de contingence VP/FP/VN/FN et **formule de Bayes** (P(malade | test positif)).
 - **Synthèse de la séance** et cellule `session_info` (versions utilisées).
 
 ## Utilisation

@@ -4,12 +4,16 @@ Exemples du cours d'**enseignement scientifique – Terminale** sur l'intelligen
 
 ## Contenu (`seance6.ipynb`)
 
+Le notebook reprend l'intégralité de la fiche TP (« Séance 6 Ens Sc IA ») et **se répond entièrement dans Jupyter** : chaque question est suivie d'une cellule « Réponses » (double-clic pour écrire).
+
+- **1°) Définition** : autonomie et adaptabilité.
 - **Exemple 0** : IA or not IA ? — débat autour de 8 propositions (tableur, GPS, Spotify, Deep Blue…).
-- **Exemple 1** : réseaux de neurones — simulateur Class'Code IAI (pixees.fr).
-- **Exemple 2** : courbe d'ajustement (régression linéaire) en Python sur `data/donnees.txt` — contexte : nombre d'abonnés d'une chaîne Twitch relevé chaque jour (jour 9 perdu) — avec prédictions interpolée (`x = 9`, fiable), extrapolée courte (`x = 22`) et lointaine (`x = 50`, peu fiable, à vérifier sur la vraie chaîne).
-- **Exemple 3** : plus proche voisin (Geogebra).
-- **Exemple 4** : données massives (Twitch).
-- **Exemple 5** : IA qui apprend par renforcement au jeu du bâton (entraînement commenté, table `V(s)` apprise, évaluation, puis jeu contre l'IA).
+- **2°) Apprentissage Machine** : définition, puis les trois modalités :
+  - **a) supervisé** — Exemple 1 : réseaux de neurones (Class'Code IAI, pixees.fr) ; Exemple 2 : courbes d'ajustement (régression linéaire) sur le **prix du m² dans le 6ᵉ arrondissement de Paris** (`data/donnees.txt`, année 0 = 2000) avec prédictions 2021 (à comparer au prix réel de 15 291 €), 2022 et 2050 (extrapolation peu fiable) ; Exemple 3 : plus proche voisin (diagnostic tumeurs malignes/bénignes, Geogebra).
+  - **b) non supervisé** — Exemple 4 : Twitch (cartographie des chaînes, suggestions de streamers).
+  - **c) par renforcement** — Exemple 5 : IA au jeu du bâton (type Fort Boyard ; entraînement commenté, table `V(s)` apprise, évaluation, puis jeu contre l'IA).
+- **d) Bilan** : Quizz 1, 2, 3 (avec les schémas d'aide).
+- **3°) Des limites ?** — Exemple 6 : robot Microsoft « Tay » (biais) ; Exemple 7 : algorithmes de suggestion YouTube (biais de confirmation, effet bulle, schéma à compléter) ; Exemple 8 : lois de la robotique d'Asimov.
 - **Synthèse de la séance** et cellule `session_info` (versions utilisées).
 
 ## Utilisation

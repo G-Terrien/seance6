@@ -6,10 +6,11 @@ Exemples du cours d'**enseignement scientifique – Terminale** sur l'intelligen
 
 - **Exemple 0** : IA or not IA ? — débat autour de 8 propositions (tableur, GPS, Spotify, Deep Blue…).
 - **Exemple 1** : réseaux de neurones — simulateur Class'Code IAI (pixees.fr).
-- **Exemple 2** : courbe d'ajustement (régression linéaire) en Python sur `data/donnees.txt`, avec prédiction du point manquant (`x = 9`).
+- **Exemple 2** : courbe d'ajustement (régression linéaire) en Python sur `data/donnees.txt` — contexte : nombre d'abonnés d'une chaîne Twitch relevé chaque jour (jour 9 perdu) — avec prédictions interpolée (`x = 9`, fiable), extrapolée courte (`x = 22`) et lointaine (`x = 50`, peu fiable, à vérifier sur la vraie chaîne).
 - **Exemple 3** : plus proche voisin (Geogebra).
 - **Exemple 4** : données massives (Twitch).
-- **Exemple 5** : IA qui apprend par renforcement au jeu du bâton (entraînement, table `V(s)` apprise, évaluation, puis jeu contre l'IA).
+- **Exemple 5** : IA qui apprend par renforcement au jeu du bâton (entraînement commenté, table `V(s)` apprise, évaluation, puis jeu contre l'IA).
+- **Synthèse de la séance** et cellule `session_info` (versions utilisées).
 
 ## Utilisation
 

@@ -16,7 +16,8 @@ Le notebook reprend l'intégralité de la fiche TP (« Séance 6 Ens Sc IA ») e
 - **3°) Des limites ?** — Exemple 6 : robot Microsoft « Tay » (données d'entraînement polluées) ; Exemple 7 : algorithmes de suggestion YouTube (biais de confirmation, effet bulle, schéma à tracer en Python) ; Exemple 8 : lois de la robotique d'Asimov.
 - **4°) Exemple 9 : une IA qui reconnaît des chiffres manuscrits** — démonstration guidée avec **scikit-learn** (k plus proches voisins) : entraînement/test, précision honnête ≈ 98 %, puis **« faites deviner VOTRE écriture à l'IA »** : dessin sur grille papier 8×8 (`img/grille_vide.png` imprimable, à recopier en valeurs) ou photo du dessin convertie en 8×8 avec PIL — avec la discussion sur la représentativité des données d'entraînement. Nécessite scikit-learn (disponible sur Basthon).
 - **Exemple 10 (bonus, pour les plus rapides)** — test de diagnostic : tableau de contingence VP/FP/VN/FN et **formule de Bayes** (P(malade | test positif)).
-- **Synthèse : ma fiche bilan de la séquence** — texte à trous avec banque de mots (11 termes) et correction dévoilable, à conserver dans le cours ; puis cellule `session_info` (versions utilisées).
+- **Synthèse : ma fiche bilan de la séquence** — texte à trous avec banque de mots (11 termes) et correction dévoilable, à conserver dans le cours.
+- **5°) Et ces deux dernières années : raisonner, agir et découvrir** (ouverture) — modèles de raisonnement, agents IA, AlphaFold (Nobel de chimie 2024), AI Act et souveraineté des modèles, chacun relié aux notions du TP ; puis cellule `session_info` (versions utilisées).
 - **Actualité** — frise historique prolongée (AlphaGo 2016, ChatGPT 2022), proposition ChatGPT dans l'exemple 0, RLHF dans l'exemple 5, empreinte énergétique d'un entraînement (exemple 4).
 
 ## Utilisation
